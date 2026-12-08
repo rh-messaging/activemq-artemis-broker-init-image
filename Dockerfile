@@ -1,4 +1,4 @@
-FROM registry-proxy.engineering.redhat.com/rh-osbs/amq-broker-7-amq-broker-714-openshift-rhel9@sha256:b027e75794077e56a0c975b6c468919ef7744a40a2958f874e898d0d4b27da96
+FROM registry-proxy.engineering.redhat.com/rh-osbs/amq-broker-7-amq-broker-714-openshift-rhel9@sha256:9e7615a44a9050b790c3f1b7d7c9da24dcc088a9b58a34f67cd2c026a4d87167
 
 USER root
 
